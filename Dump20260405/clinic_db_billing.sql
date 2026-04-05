@@ -1,0 +1,37 @@
+-- MySQL dump 10.13  Distrib 8.0.45, for Win64 (x86_64)
+--
+-- Host: 127.0.0.1    Database: clinic_db
+-- ------------------------------------------------------
+-- Server version	8.0.45
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!50503 SET NAMES utf8 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+
+--
+-- Dumping data for table `billing`
+--
+
+LOCK TABLES `billing` WRITE;
+/*!40000 ALTER TABLE `billing` DISABLE KEYS */;
+INSERT INTO `billing` VALUES (1,4,500.00,'Paid'),(2,1,980.00,'Pending'),(3,2,750.00,'Partially Paid'),(4,3,400.00,'paid'),(5,5,600.00,'Paid'),(6,6,1500.00,'Pending'),(7,7,1200.00,'Paid'),(8,8,850.00,'Partially Paid'),(9,9,700.00,'Paid'),(10,10,1300.00,'Paid'),(11,11,950.00,'Pending'),(12,12,1400.00,'Paid'),(13,14,650.00,'Paid'),(14,15,900.00,'Partially Paid'),(15,16,1100.00,'Paid'),(16,17,1250.00,'Pending'),(17,18,800.00,'Paid'),(18,19,700.00,'Paid'),(19,21,950.00,'Pending'),(20,31,1050.00,'Paid'),(21,22,1300.00,'Partially Paid'),(22,23,1500.00,'Paid'),(23,24,1100.00,'Pending'),(24,25,850.00,'Paid'),(25,26,1200.00,'Pending'),(26,28,750.00,'Paid'),(27,27,680.00,'Partially Paid'),(28,33,900.00,'Paid'),(29,34,1400.00,'Pending'),(30,35,1250.00,'Paid'),(31,36,720.00,'Paid'),(32,37,1350.00,'Pending'),(33,38,1450.00,'Paid'),(34,29,1050.00,'Paid'),(35,49,880.00,'Paid'),(36,48,920.00,'Partially Paid'),(37,47,870.00,'Paid'),(38,46,1000.00,'Pending'),(39,45,780.00,'Paid'),(40,44,1220.00,'Paid'),(41,43,950.00,'Pending'),(42,42,1300.00,'Paid'),(43,41,1150.00,'Pending'),(44,40,890.00,'Paid'),(45,13,1050.00,'Pending'),(46,39,800.00,'Pending');
+/*!40000 ALTER TABLE `billing` ENABLE KEYS */;
+UNLOCK TABLES;
+/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+
+/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+
+-- Dump completed on 2026-04-05 17:18:59
